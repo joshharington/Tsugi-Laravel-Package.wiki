@@ -21,3 +21,5 @@ Route::any('/', function (\Illuminate\Http\Request $request) {
 ````
 
 Open up the project in Tsugi and you should see the following:
+
+![Tsugi using Laravel](https://github.com/joshharington/Tsugi-Laravel-Package/blob/master/_files/tsugi-laravel.png)
